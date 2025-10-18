@@ -4,7 +4,7 @@ This page explains how to install and configure `SeriesIntroRecognizer` on syste
 
 1. Install a **matching CuPy version** for your GPU.  
    Guide: <https://docs.cupy.dev/en/stable/install.html>
-2. Verify with `pytest` or `cupy.cuda.runtime.getDeviceCount()`.
+2. Verify with `cupy.cuda.runtime.getDeviceCount()`.
 3. Run `pip install series_intro_recognizer`.
 
 The system is ready once both GPU and dependency checks succeed.
