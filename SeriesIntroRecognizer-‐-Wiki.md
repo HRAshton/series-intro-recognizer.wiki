@@ -2,8 +2,8 @@
 GPU-accelerated detection of recurring intros/outros across episodes. See installation, configuration, and a four-step pipeline from audio prep to final intervals.
 
 # Quick Start
-- Install and verify GPU, then `pip install series_intro_recognizer`. See **Installation**. :contentReference[oaicite:0]{index=0}
-- Tune key parameters like `precision_secs`, `series_window`, and segment bounds in **Configuration**. :contentReference[oaicite:1]{index=1}
+- Install and verify GPU, then `pip install series_intro_recognizer`. See **Installation**.
+- Tune key parameters like `precision_secs`, `series_window`, and segment bounds in **Configuration**.
 - Run examples in **Usage**.
 
 # Pipeline
