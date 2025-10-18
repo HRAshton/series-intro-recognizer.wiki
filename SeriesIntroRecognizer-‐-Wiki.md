@@ -9,27 +9,27 @@ GPU-accelerated detection of recurring intros/outros across episodes. See instal
 # Pipeline
 - **Step 1 — Audio Data Preparation**  
   Decode, resample to a unified rate, mono-convert, normalize, apply optional `(offset, duration)`, and drop too-short signals. :contentReference[oaicite:3]{index=3}  
-  [Read more →](Step-1-‐-Audio-Data-Preparation.md)
+  [Read more →](../Step-1-‐-Audio-Data-Preparation)
 
 - **Step 2 — Correlation and Offset Detection**  
   Pairwise async scan for coarse matches, then sync refinement for precise offsets; collect per-pair offset tuples. :contentReference[oaicite:4]{index=4}  
-  [Read more →](Step-2-‐-Correlation-and-Offset-Detection.md)
+  [Read more →](../Step-2-‐-Correlation-and-Offset-Detection)
 
 - **Step 3 — Best Offset Finder**  
   Consolidate many candidate intervals via NaN filtering, “close-values” fast path, then KMeans with silhouette; return a single `Interval(start, end)`. :contentReference[oaicite:5]{index=5}  
-  [Read more →](Step-3-‐-Find-Best-Offset.md)
+  [Read more →](../Step-3-‐-Find-Best-Offset)
 
 - **Step 4 — Interval Construction and Improvement**  
   Assemble the longest correlated run around the best interval, enforce bounds, adjust edges, map to episodes, and deduplicate. :contentReference[oaicite:6]{index=6}  
-  [Read more →](Step-4-‐-Interval-Construction-and-Improvement.md)
+  [Read more →](../Step-4-‐-Interval-Construction-and-Improvement)
 
 # Core Docs
 - **Installation** — GPU setup, CuPy variants, verification, common issues. :contentReference[oaicite:7]{index=7}  
-  [Open →](Installation.md)
+  [Open →](../Installation)
 - **Configuration** — User-facing parameters with effects and interactions. :contentReference[oaicite:8]{index=8}  
-  [Open →](Configuration.md)
+  [Open →](../Configuration)
 - **Usage** — File- and sample-based entry points, inputs/outputs, important warnings. :contentReference[oaicite:9]{index=9}  
-  [Open →](Usage.md)
+  [Open →](../Usage)
 
 # Navigation
 - Use the pipeline in order: Step 1 → Step 2 → Step 3 → Step 4.
