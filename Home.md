@@ -2,7 +2,7 @@
 
 ---
 
-## 📘 Quick Links
+# 📘 Quick Links
 
 - [[Installation]]
 - [[Configuration]]
@@ -14,7 +14,7 @@
 
 ---
 
-## ⚙️ Key Features
+# ⚙️ Key Features
 
 - Full GPU acceleration via CuPy  
 - Adjustable segment detection parameters  
@@ -22,7 +22,7 @@
 - Clustering-based offset estimation  
 - Configurable precision and correlation windows
 
-## 🧠 Implementation Overview
+# 🧠 Implementation Overview
 
 The recognizer compares multiple episodes, identifies repeating correlated segments, and outputs start–end timestamps marking shared intros or outros.
 
@@ -35,7 +35,7 @@ D --> E[Interval Refinement]
 E --> F[Final Output Intervals]
 ```
 
-### 🔍 Chart Block Descriptions
+## 🔍 Chart Block Descriptions
 
 | Block | Description |
 |--------|-------------|
