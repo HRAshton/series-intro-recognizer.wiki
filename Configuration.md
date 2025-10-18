@@ -8,9 +8,8 @@ It ensures reproducibility and controls sensitivity, precision, and performance 
 - **Type:** `int`
 - **Default:** `44100`
 - **Meaning:**  
-  Sampling rate (in Hz) to which all audio files are sampled.
+  Sampling rate (in Hz) to which all audio files are resampled.
 - **Effect:**  
-  Is used only for checking audio consistency. If the input audio has a different rate, an error is raised.  
   You can use higher rates to preserve more frequency detail but increase processing time and memory use. However, there is no benefit beyond the original recording rate.
 
 ## 2. `min_segment_length_sec`
