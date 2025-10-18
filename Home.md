@@ -16,7 +16,15 @@
 
 ---
 
-## 🧠 Overview
+## ⚙️ Key Features
+
+- Full GPU acceleration via CuPy  
+- Adjustable segment detection parameters  
+- Works with `.wav` or raw NumPy arrays  
+- Clustering-based offset estimation  
+- Configurable precision and correlation windows
+
+## 🧠 Implementation Overview
 
 The recognizer compares multiple episodes, identifies repeating correlated segments, and outputs start–end timestamps marking shared intros or outros.
 
@@ -29,9 +37,7 @@ D --> E[Interval Refinement]
 E --> F[Final Output Intervals]
 ```
 
----
-
-## 🔍 Chart Block Descriptions
+### 🔍 Chart Block Descriptions
 
 | Block | Description |
 |--------|-------------|
@@ -41,13 +47,3 @@ E --> F[Final Output Intervals]
 | **Offset Clustering** | Aggregates all strong correlation offsets using KMeans clustering. This identifies the dominant offset values that appear across multiple episode comparisons, filtering random or weak matches. The resulting cluster centers represent consistent intro positions. |
 | **Interval Refinement** | Refines detected correlated segments. Short gaps below `cfg.offset_searcher_sequential_secs` are merged, while overly long or edge-skewed intervals are trimmed. This produces smooth, realistic intro/outro regions that match actual content transitions. |
 | **Final Output Intervals** | Produces the final list of `(start, end)` timestamps for recurring segments. These represent the recognized intros or outros across the analyzed series. |
-
----
-
-## ⚙️ Key Features
-
-- Full GPU acceleration via CuPy  
-- Adjustable segment detection parameters  
-- Works with `.wav` or raw NumPy arrays  
-- Clustering-based offset estimation  
-- Configurable precision and correlation windows
