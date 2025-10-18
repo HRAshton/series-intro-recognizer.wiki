@@ -49,7 +49,7 @@ Per-episode intervals.
 
 ```mermaid
 flowchart TD
-A[Best Interval (Step 3)] --> B[Longest-run Assembly]
+A["Best Interval (Step 3)"] --> B[Longest-run Assembly]
 B --> C[Bounds Filtering]
 C --> D[Edge Adjustment]
 D --> E[Episode Mapping]
