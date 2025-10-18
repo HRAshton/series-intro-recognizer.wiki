@@ -8,7 +8,7 @@ GPU-accelerated detection of recurring intros/outros across episodes. See instal
 
 # Pipeline
 - **Step 1 — Audio Data Preparation**  
-  Decode, resample to a unified rate, mono-convert, normalize, apply optional `(offset, duration)`, and drop too-short signals.
+  Decode, resample to a unified rate, mono-convert, normalize, apply optional `(offset, duration)`, and drop too-short signals.  
   [Read more →](Step-1-‐-Audio-Data-Preparation)
 
 - **Step 2 — Correlation and Offset Detection**  
