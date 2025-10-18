@@ -1,7 +1,5 @@
 This page explains how to install and configure `SeriesIntroRecognizer` on systems using NVIDIA or AMD GPUs.
 
----
-
 # TL;DR
 
 1. Install a **matching CuPy version** for your GPU.  
@@ -12,8 +10,6 @@ This page explains how to install and configure `SeriesIntroRecognizer` on syste
 
 The system is ready once both GPU and dependency checks succeed.
 
----
-
 # Basic Installation
 
 ```bash
@@ -21,8 +17,6 @@ pip install series_intro_recognizer
 ```
 
 The library depends on **CuPy** for GPU acceleration and **NumPy**, **SciPy**, **scikit-learn**, and **librosa** for signal processing.
-
----
 
 # System Requirements
 
@@ -33,8 +27,6 @@ The library depends on **CuPy** for GPU acceleration and **NumPy**, **SciPy**, *
 | **RAM** | ≥ 4 GB recommended |
 | **Storage** | ~200 MB for dependencies |
 | **Supported OS** | Linux, macOS, Windows (64-bit) |
-
----
 
 # Installing CuPy
 
@@ -59,8 +51,6 @@ import cupy as cp
 print(cp.cuda.runtime.getDeviceCount())
 ```
 
----
-
 # Common Issues and Fixes
 
 | Problem | Cause | Solution |
@@ -69,8 +59,6 @@ print(cp.cuda.runtime.getDeviceCount())
 | **`OMP_NUM_THREADS` warning** | Known scikit-learn issue (memory leak) | Set `OMP_NUM_THREADS=1` in your environment. Safe for short runs. |
 | **Excessive runtime** | Entire episodes passed instead of trimmed clips | Use only first or last few minutes of each file; long inputs slow correlation. You also can adjust configuration parameters to use longer segments for processing. |
 | **No GPU detected** | Missing CUDA/ROCm drivers | Install proper drivers and recheck with `cupy.cuda.runtime.getDeviceCount()`. |
-
----
 
 # Development Setup
 
