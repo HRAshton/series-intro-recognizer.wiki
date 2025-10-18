@@ -1,4 +1,4 @@
-# HRAshton / SeriesIntroRecognizer
+# Home
 
 `SeriesIntroRecognizer` detects repeated intro/outro segments across a series using GPU-accelerated audio correlation.
 
